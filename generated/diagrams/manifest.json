@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-06-01T05:59:21.978Z",
+  "diagrams": {
+    "runtime-composition": {
+      "id": "runtime-composition",
+      "sourceHash": "cd3afb9838e287a2d7228dfd9dc9620772dfa5b83465aafa6d1b1177f3d31646",
+      "pngPath": "generated/diagrams/runtime-composition.png",
+      "width": 1280,
+      "height": 720
+    },
+    "local-development-flow": {
+      "id": "local-development-flow",
+      "sourceHash": "72736ebf89d38e83ae17187689f0a2bcc25552dfd7d34f6055939cafa6991ceb",
+      "pngPath": "generated/diagrams/local-development-flow.png",
+      "width": 1280,
+      "height": 720
+    },
+    "registry-promotion-flow": {
+      "id": "registry-promotion-flow",
+      "sourceHash": "9a2749aad8a58343ae160841b51f377bf02e2c9265f51445eda95e53f7d950c9",
+      "pngPath": "generated/diagrams/registry-promotion-flow.png",
+      "width": 1280,
+      "height": 720
+    },
+    "import-map-resolution": {
+      "id": "import-map-resolution",
+      "sourceHash": "d2a6ac83d2a57c3ba45ee3b9e6f6e4e3e4aab653154058128c8d6d903be138f3",
+      "pngPath": "generated/diagrams/import-map-resolution.png",
+      "width": 1280,
+      "height": 720
+    },
+    "product-mount-lifecycle": {
+      "id": "product-mount-lifecycle",
+      "sourceHash": "d9be96fcac7edcd61989c7344cae85424b83ebfc26d2f3b1b7051ed552f408ce",
+      "pngPath": "generated/diagrams/product-mount-lifecycle.png",
+      "width": 1280,
+      "height": 720
+    }
+  }
+}
